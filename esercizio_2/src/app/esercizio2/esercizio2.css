@@ -1,0 +1,15 @@
+h2 {
+  color: #388e3c;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  background: #e8f5e9;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 5px;
+}

@@ -1,0 +1,13 @@
+<h2>Esercizio 1: esempio di *ngIf</h2>
+
+<!-- Pulsante per mostrare/nascondere il messaggio -->
+<button (click)="toggleMessaggio()">
+  {{ mostraMessaggio ? 'Nascondi' : 'Mostra' }} messaggio
+</button>
+
+<!-- Direttiva *ngIf -->
+<p *ngIf="mostraMessaggio">
+  ✅ Ciao! Questo messaggio è visibile solo quando mostraMessaggio è TRUE.
+</p>
+
+
